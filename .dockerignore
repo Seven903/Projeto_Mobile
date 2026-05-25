@@ -1,0 +1,14 @@
+node_modules
+.next
+.turbo
+.git
+*.md
+*.log
+coverage
+.env
+.env.local
+.env.*.local
+dist
+*.test.ts
+*.spec.ts
+__tests__
